@@ -1,6 +1,6 @@
 # Cisco voice troubleshooting tools
 
-Nine free browser tools, a CUBE failure cheat sheet and a small offline log checker, for people who run Cisco CUBE and CUCM.
+Ten free browser tools, a CUBE failure cheat sheet and a small offline log checker, for people who run Cisco CUBE and CUCM.
 
 ## Free browser tools
 
@@ -12,6 +12,7 @@ All of them are at [iptbuzz.github.io](https://iptbuzz.github.io/). No ads, no s
 | You have one error code or log line from CUBE | [CUBE Error Lookup](https://iptbuzz.blogspot.com/2026/12/cube-error-lookup-sip-codes-q850-causes.html) |
 | A call takes the wrong dial-peer | [CUBE Dial-Peer Tester](https://iptbuzz.github.io/cube-dial-peer-tester/) |
 | A number is changed wrongly, or not at all | [Voice Translation Rule Tester](https://iptbuzz.github.io/cisco-voice-translation-rule-tester/) |
+| Your provider wants another caller ID or SIP header, or a SIP profile does nothing | [CUBE SIP Profile Tester](https://iptbuzz.github.io/cube-sip-profile-tester/) |
 | You want to check a CUBE config for security gaps and mistakes | [CUBE Config Health Check](https://iptbuzz.github.io/cube-config-health-check/) |
 | You have a cause code or call records from CUCM | [CUCM CDR and Cause Code Reader](https://iptbuzz.github.io/cucm-cdr-cause-codes/) |
 | You need a list that the CUCM web page does not give you | [CUCM SQL Query Builder](https://iptbuzz.github.io/cucm-sql-query-builder/) |
@@ -32,6 +33,9 @@ What Cisco Unified Border Element (CUBE) failures look like in the debugs, and w
 | 503 on a TLS trunk | `alert read:fatal` or `alert write:fatal` | `read`: the far end rejected CUBE. `write`: CUBE rejected the far end. | [TLS handshake failure](https://iptbuzz.blogspot.com/2026/12/cube-sip-tls-handshake-failure-find.html) |
 | 488 Not Acceptable | The SDP offer sent just before it | Codecs, G.729 annex B, early offer, RTP or SRTP | [488 causes](https://iptbuzz.blogspot.com/2026/12/cube-488-not-acceptable-media-codec.html) |
 | 403 on forwarded or outbound calls | `P-Asserted-Identity`, `From`, `Diversion` | Send a caller ID the provider accepts | [403 Forbidden](https://iptbuzz.blogspot.com/2026/12/cube-403-forbidden-on-forwarded-or.html) |
+| A SIP profile is on the dial-peer and nothing changes | `debug voice translation` shows each try with the text and the pattern | A plus sign without a backslash, the wrong word after `request`, or another profile that wins | [SIP profiles explained](https://iptbuzz.blogspot.com/2026/12/cube-sip-profiles-explained.html), [examples](https://iptbuzz.blogspot.com/2026/12/cisco-cube-sip-profile-examples.html) |
+| 404 or a wrong number after adding a translation profile | The number in the INVITE that CUBE sends | Incoming profile: before CUBE picks the dial-peer. Outgoing: after it. | [Incoming vs outgoing](https://iptbuzz.blogspot.com/2026/12/cube-translation-profile-incoming-vs.html), [translation rules](https://iptbuzz.blogspot.com/2026/12/cisco-voice-translation-rules-explained.html) |
+| 911 calls would show the main number | `show dialplan number 911` (never call 911 as a test) | Give 911 its own dial-peer | [911 dial-peer](https://iptbuzz.blogspot.com/2026/12/cube-911-emergency-dial-peer.html) |
 | Answered call drops after about 30 seconds | Repeated `200 OK`, then `Reason: Q.850;cause=86` | The Contact address the ACK goes to | [30 seconds or 15 minutes](https://iptbuzz.blogspot.com/2026/12/cube-calls-drop-after-30-seconds-or-15.html) |
 | One side hears nothing | `tx:0/0` on one leg in `show call active voice brief` | The `bind media` interface on each dial-peer | [One-way audio](https://iptbuzz.blogspot.com/2026/12/cube-one-way-audio-wrong-sip-bind-media.html) |
 | IVR ignores key presses | No payload 101 in the provider's `m=audio` line | `dtmf-relay` on both dial-peers | [DTMF](https://iptbuzz.blogspot.com/2026/12/cube-dtmf-not-working-ivr-ignores-key.html) |
