@@ -4,19 +4,19 @@ Nine free browser tools, a CUBE failure cheat sheet and a small offline log chec
 
 ## Free browser tools
 
-No sign-up and nothing to install. What you paste stays in your browser.
+All of them are at [iptbuzz.github.io](https://iptbuzz.github.io/). No ads, no sign-up and nothing to install. What you paste stays in your browser.
 
 | Your problem | Tool |
 |--|--|
-| A call failed, and you have a SIP debug from CUBE | [CUBE SIP Debug Analyzer](https://iptbuzz.blogspot.com/p/cube-sip-debug-analyzer.html) |
+| A call failed, and you have a SIP debug from CUBE | [CUBE SIP Debug Analyzer](https://iptbuzz.github.io/cube-sip-debug-analyzer/) |
 | You have one error code or log line from CUBE | [CUBE Error Lookup](https://iptbuzz.blogspot.com/2026/12/cube-error-lookup-sip-codes-q850-causes.html) |
-| A call takes the wrong dial-peer | [CUBE Dial-Peer Tester](https://iptbuzz.blogspot.com/p/cube-dial-peer-tester.html) |
-| A number is changed wrongly, or not at all | [Voice Translation Rule Tester](https://iptbuzz.blogspot.com/p/cisco-voice-translation-rule-tester.html) |
-| You want to check a CUBE config for security gaps and mistakes | [CUBE Config Health Check](https://iptbuzz.blogspot.com/p/cube-config-health-check.html) |
-| You have a cause code or call records from CUCM | [CUCM CDR and Cause Code Reader](https://iptbuzz.blogspot.com/p/cucm-cdr-cause-codes.html) |
-| You need a list that the CUCM web page does not give you | [CUCM SQL Query Builder](https://iptbuzz.blogspot.com/p/cucm-sql-query-builder.html) |
-| CUCM replication shows a state you do not know | [CUCM Replication Status Reader](https://iptbuzz.blogspot.com/p/cucm-replication-status-reader.html) |
-| You need to know if a certificate fits CUCM, CUBE, Expressway or Unity | [Cisco UC Certificate Checker](https://iptbuzz.blogspot.com/p/certificate-client-authentication.html) |
+| A call takes the wrong dial-peer | [CUBE Dial-Peer Tester](https://iptbuzz.github.io/cube-dial-peer-tester/) |
+| A number is changed wrongly, or not at all | [Voice Translation Rule Tester](https://iptbuzz.github.io/cisco-voice-translation-rule-tester/) |
+| You want to check a CUBE config for security gaps and mistakes | [CUBE Config Health Check](https://iptbuzz.github.io/cube-config-health-check/) |
+| You have a cause code or call records from CUCM | [CUCM CDR and Cause Code Reader](https://iptbuzz.github.io/cucm-cdr-cause-codes/) |
+| You need a list that the CUCM web page does not give you | [CUCM SQL Query Builder](https://iptbuzz.github.io/cucm-sql-query-builder/) |
+| CUCM replication shows a state you do not know | [CUCM Replication Status Reader](https://iptbuzz.github.io/cucm-dbreplication-runtimestate/) |
+| You need to know if a certificate fits CUCM, CUBE, Expressway or Unity | [Cisco UC Certificate Checker](https://iptbuzz.github.io/cisco-uc-certificate-checker/) |
 
 I compare their answers with real devices in my lab. Each tool page says what was tested and what the tool cannot see.
 
