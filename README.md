@@ -1,6 +1,6 @@
 # Cisco voice troubleshooting tools
 
-Ten free browser tools, a CUBE failure cheat sheet and a small offline log checker, for people who run Cisco CUBE and CUCM.
+Eleven free browser tools, a CUBE failure cheat sheet and a small offline log checker, for people who run Cisco CUBE and CUCM.
 
 ## Free browser tools
 
@@ -18,6 +18,7 @@ All of them are at [iptbuzz.github.io](https://iptbuzz.github.io/). No ads, no s
 | You need a list that the CUCM web page does not give you | [CUCM SQL Query Builder](https://iptbuzz.github.io/cucm-sql-query-builder/) |
 | CUCM replication shows a state you do not know | [CUCM Replication Status Reader](https://iptbuzz.github.io/cucm-dbreplication-runtimestate/) |
 | You need to know if a certificate fits CUCM, CUBE, Expressway or Unity | [Cisco UC Certificate Checker](https://iptbuzz.github.io/cisco-uc-certificate-checker/) |
+| You want to change the Finesse desktop of Unified CCX agents, or know what they see when a server fails | [Finesse Desktop Layout Simulator](https://iptbuzz.github.io/finesse-desktop-layout-simulator/) |
 
 I compare their answers with real devices in my lab. Each tool page says what was tested and what the tool cannot see.
 
